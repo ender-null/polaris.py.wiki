@@ -5,7 +5,7 @@
 3. Go to the Polaris directory.
   - `cd polaris`
 4. Copy the sample config file and add the bot token.
-  - `mv bots/sample.json.example bots/mybot.json`
+  - `mv bots/config.json.example bots/mybot.json`
   - `nano bots/mybot.json`
 5. Run it!
   - `./runme.sh`
